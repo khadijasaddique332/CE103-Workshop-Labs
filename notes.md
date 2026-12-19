@@ -1,0 +1,1 @@
+In this lab, I learned how to create and manage a GitHub repository, upload project files, and track changes using commits. I also learned how to create a new branch and merge changes into the main branch through a pull request.
